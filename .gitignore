@@ -5,4 +5,10 @@ out
 .eslintcache
 *.log*
 
-authorized_tokens.json
+# Local editor / tool configs
+.opencode/
+.vscode/
+.idea/
+.cursor/
+.fleet/
+AGENTS.md
