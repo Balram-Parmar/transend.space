@@ -1,0 +1,144 @@
+.page {
+  min-height: calc(100vh - 44px);
+  padding: 0 1.25rem 3rem;
+}
+
+.main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding-top: 2.5rem;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.25rem;
+}
+
+.you {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.4rem 0.95rem 0.4rem 0.4rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--pill);
+  background: rgba(13, 24, 31, 0.75);
+}
+
+.youAvatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: rgba(0, 229, 255, 0.12);
+  color: var(--cyan-300);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.youText {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.youLabel {
+  flex: none;
+  color: var(--cyan-500);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.youName {
+  overflow: hidden;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.heroNote {
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+.section {
+  margin-bottom: 2.75rem;
+}
+
+.sectionHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: #eefdff;
+}
+
+.blurb {
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.count {
+  flex: none;
+  min-width: 30px;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--pill);
+  color: var(--cyan-300);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.count[data-tone='warn'] {
+  border-color: rgba(0, 229, 255, 0.45);
+  background: rgba(0, 229, 255, 0.08);
+}
+
+.list {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px dashed var(--line);
+  border-radius: 16px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.empty::before {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--cyan-500);
+  border-radius: 50%;
+  background: rgba(0, 229, 255, 0.12);
+}
