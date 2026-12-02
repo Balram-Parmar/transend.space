@@ -57,7 +57,7 @@ The window is frameless with a custom title bar that shows a live "Ready / In pr
 - **Direct device-to-device streaming** — the sender hosts the files and the receiver downloads them; no intermediary server is involved.
 - **HTTPS control channel** — peer communication runs over a locally generated TLS certificate.
 - **Sensible file handling** — MIME types are inferred from extensions (with an `application/octet-stream` fallback), and downloads are organized into a folder per transfer.
-- **Cross-platform packaging** — NSIS installer for Windows, DMG for macOS, and AppImage / deb / rpm for Linux.
+- **Cross-platform packaging** — NSIS installer and a portable executable for Windows, DMG for macOS, and AppImage / deb / rpm for Linux.
 - **Context-isolated renderer** — a preload bridge exposes only the specific APIs the UI needs.
 
 ## Getting started
@@ -90,7 +90,7 @@ npm run start       # preview the existing out/ build without rebuilding
 ### Package for your platform
 
 ```bash
-npm run build:win      # NSIS installer (.exe)
+npm run build:win      # NSIS installer (.exe) + portable executable (.exe)
 npm run build:mac      # DMG (.dmg)
 npm run build:linux    # AppImage, .deb and .rpm
 npm run build:unpack   # unpacked directory (packaging smoke test)

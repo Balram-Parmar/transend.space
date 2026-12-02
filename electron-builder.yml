@@ -13,11 +13,16 @@ files:
   - icons/**
 win:
   executableName: transends
+  target:
+    - nsis
+    - portable
 nsis:
   artifactName: ${name}-${version}-setup.${ext}
   shortcutName: ${productName}
   uninstallDisplayName: ${productName}
   createDesktopShortcut: always
+portable:
+  artifactName: ${name}-${version}-portable.${ext}
 mac:
   entitlementsInherit: icons/entitlements.mac.plist
   extendInfo:
