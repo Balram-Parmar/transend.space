@@ -1,0 +1,100 @@
+.card {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(13, 24, 31, 0.75);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--glow);
+}
+
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--navy-950);
+  color: var(--cyan-300);
+  font-size: 0.72rem;
+}
+
+.details {
+  min-width: 0;
+}
+
+.title {
+  overflow: hidden;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.files {
+  margin-top: 0.75rem;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.76rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.actions button {
+  min-height: 36px;
+  padding: 0.4rem 1.1rem;
+  border-radius: var(--pill);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.decline {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--cyan-300);
+}
+
+.decline:hover {
+  border-color: var(--cyan-500);
+  background: rgba(0, 229, 255, 0.06);
+}
+
+.accept {
+  border: 1px solid transparent;
+  background: var(--cyan-500);
+  color: #04141a;
+}
+
+.accept:hover {
+  background: var(--cyan-400);
+  box-shadow: var(--glow);
+  transform: translateY(-1px);
+}
